@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sujal Kumar | Personal Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:url("bg.jpg");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+header{
+    background:rgba(0,0,0,0.6);
+    text-align:center;
+    padding:50px;
+    animation:slideDown 1.5s ease;
+}
+
+@keyframes slideDown{
+    from{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+header{
+    text-align:center;
+    padding:30px 20px;
+}
+
+header h1,
+header p{
+    background:rgba(0,0,0,0.55);
+    backdrop-filter:blur(5px);
+    color:white;
+    padding:10px 20px;
+    border-radius:12px;
+    display:inline-block;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:30px;
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.gallery img{
+    width:300px;
+    border-radius:15px;
+    transition:0.5s;
+}
+
+.gallery img:hover{
+    transform:scale(1.08);
+}
+
+.about{
+    animation:fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }  
+}
+
+.about h2{
+    margin-bottom:15px;
+}
+
+.about p{
+    font-size:18px;
+    line-height:1.7;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sujal Kumar</h1>
+    <p>BCA Student | Future Developer</p>
+</header>
+
+<div class="container">
+
+    <div class="gallery">
+        <img src="jpg.1.png" alt="Photo 1">
+        <img src="jpg.2.png" alt="Photo 2">
+    </div>
+
+    <div class="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! My name is Sujal Kumar.
+            I am a BCA student and passionate about coding,
+            technology and web development.
+            Welcome to my personal website.
+        </p>
+        <h2>Contact Me</h2>
+<p>📞 Mobile: 6205511476
+
+</p><h2>Connect With Me</h2>
+
+<p>
+    📞 <a href="tel:6205511476">Call Me</a>
+</p>
+
+<p>
+    💬 <a href="https://wa.me/91+6205511476" target="_blank">
+        WhatsApp Me
+    </a>
+</p>
+
+<p>
+    📧 <a href="mailto:Sujalkumar88742@gmail.com">
+        Email Me
+    </a>
+</p>
+
+<p>
+    ▶️ <a href="https://www.linkedin.com/in/sujal-kumar-5892a4268?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+        LinkedIn
+    </a>
+</p>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Sujal Kumar | All Rights Reserved
+</footer>
+
+</body>
+</html>
